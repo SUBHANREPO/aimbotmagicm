@@ -1,17 +1,18 @@
 {
-  "name": "speed",
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "aimbotmagicm",
   "main": "worker.mjs",
   "compatibility_date": "2026-10-19",
   "workers_dev": true,
   "preview_urls": false,
+  "send_metrics": false,
   "rules": [
     {
-      "type": "Data",
+      "type": "Text",
       "globs": [
         "**/*.lua"
       ],
       "fallthrough": true
     }
-  ],
-  "account_id": "ce44b65f7a96c0f5a15764cb4af795df"
+  ]
 }
